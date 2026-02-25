@@ -1,0 +1,91 @@
+Bridge_ID,Road_Name,Location_Latitude,Location_Longitude,Construction_Year,Bridge_Type,Last_Inspection_Date,Current_Condition_Index,Annual_Traffic_Volume,Average_Daily_Traffic,Rainfall_Annual_mm,Maintenance_History,Days_Since_Last_Maintenance,Cost_Last_Maintenance,Material_Type,Structural_Issues,Surface_Condition,Load_Capacity_Remaining,Environmental_Stress,Maintenance_Required_Days
+BR001,Palar Bridge_Chennai-Kanchipuram NH,13.2827,80.1798,2010,RCC,2024-11-15,78.5,5000000,13699,1400,"2022-03: Minor repairs; 2023-08: Expansion joint replacement",425,250000,RCC,Minor Cracks,7.2,85,6.5,45
+BR002,Cooum River Bridge_Anna Salai,13.0569,80.2425,1995,Steel,2024-10-20,65.3,8500000,23288,1200,"2021-05: Painting; 2023-11: Deck resurfacing",451,180000,Steel,Corrosion,6.1,72,7.8,30
+BR003,Adyar River Bridge_ECR,12.9986,80.2573,2005,RCC,2024-12-01,82.1,4200000,11507,1350,"2023-01: Waterproofing; 2024-06: Bearing replacement",180,320000,RCC,None,8.5,92,5.2,90
+BR004,Cauvery Bridge_Trichy-Thanjavur NH,10.7905,78.7047,1988,Arch,2024-09-10,58.2,3800000,10411,950,"2020-12: Major rehabilitation; 2023-05: Pier strengthening",563,450000,Stone,Settlement,5.8,68,8.1,15
+BR005,Vaigai River Bridge_Madurai Bypass,9.9252,78.1198,2012,RCC,2024-11-28,85.6,3200000,8767,880,"2023-09: Routine maintenance; 2024-08: Joint sealing",115,95000,RCC,None,8.9,95,4.5,120
+BR006,Tamiraparani Bridge_Tirunelveli-Thoothukudi,8.7139,77.7567,2001,RCC,2024-10-05,71.4,2900000,7945,720,"2022-07: Deck repairs; 2024-02: Drainage improvement",308,175000,RCC,Minor Cracks,7.0,80,6.8,60
+BR007,Noyyal River Bridge_Coimbatore Ring Road,11.0168,76.9558,2015,Steel,2024-12-10,88.3,6100000,16712,650,"2024-03: Inspection only; 2024-09: Bearing lubrication",92,45000,Steel,None,9.1,97,3.8,150
+BR008,Bhavani River Bridge_Salem-Erode NH,11.3410,77.7172,1992,RCC,2024-08-22,62.7,4500000,12329,780,"2021-09: Pier repair; 2023-12: Expansion joint replacement",425,285000,RCC,Cracks,6.3,74,7.5,25
+BR009,Vellar River Bridge_Cuddalore-Chidambaram,11.7480,79.7714,2008,RCC,2024-11-05,76.8,2100000,5753,1180,"2023-04: Painting; 2024-07: Minor repairs",136,125000,RCC,Minor Corrosion,7.6,86,5.9,75
+BR010,Pennar River Bridge_Chennai-Nellore NH,13.4127,80.1270,1998,Steel,2024-09-18,68.9,5800000,15890,1320,"2022-02: Deck resurfacing; 2024-01: Bearing replacement",327,390000,Steel,Corrosion,6.7,78,7.2,40
+FO001,Kathipara Flyover_Chennai,13.0199,80.2044,2009,RCC,2024-11-22,81.2,12000000,32877,1200,"2023-06: Waterproofing; 2024-09: Expansion joint repair",84,420000,RCC,Minor Cracks,8.2,88,6.1,65
+FO002,Gemini Flyover_Anna Salai Chennai,13.0601,80.2707,2003,Steel,2024-10-12,69.5,9500000,26027,1200,"2022-08: Major repairs; 2024-03: Painting",233,310000,Steel,Corrosion,6.9,81,7.4,35
+FO003,Maduravoyal Flyover_Chennai,13.0502,80.1617,2016,RCC,2024-12-05,89.1,7800000,21370,1200,"2024-05: Routine inspection; 2024-10: Joint sealing",56,75000,RCC,None,9.3,98,3.2,180
+FO004,Koyambedu Flyover_Chennai,13.0719,80.1948,2011,RCC,2024-09-28,77.3,8900000,24384,1200,"2023-02: Deck repairs; 2024-06: Drainage cleaning",267,195000,RCC,Minor Cracks,7.8,84,6.3,55
+FO005,Alandur Flyover_GST Road Chennai,13.0025,80.2061,2014,RCC,2024-11-18,83.7,6700000,18356,1200,"2023-11: Bearing replacement; 2024-08: Waterproofing",115,280000,RCC,None,8.6,91,5.1,95
+FO006,Guindy Flyover_Chennai,13.0067,80.2206,2007,Steel,2024-08-30,64.1,7200000,19726,1200,"2021-12: Major rehabilitation; 2023-09: Painting",478,525000,Steel,Corrosion,6.0,70,8.3,20
+FO007,Saidapet Flyover_Chennai,13.0210,80.2231,2005,RCC,2024-10-25,72.6,8100000,22192,1200,"2022-11: Deck resurfacing; 2024-04: Joint repairs",218,245000,RCC,Cracks,7.1,79,7.0,45
+FO008,Vadapalani Flyover_Chennai,13.0504,80.2120,2012,RCC,2024-12-01,84.9,5900000,16164,1200,"2024-01: Routine maintenance; 2024-09: Bearing lubrication",91,110000,RCC,None,8.8,94,4.3,110
+FO009,Porur Flyover_Chennai,13.0354,80.1564,2015,RCC,2024-11-10,86.4,6400000,17534,1200,"2024-04: Inspection; 2024-08: Minor repairs",102,85000,RCC,None,9.0,96,3.9,135
+FO010,Tambaram Flyover_GST Road,12.9229,80.1275,2013,RCC,2024-09-15,79.8,5500000,15068,1250,"2023-07: Waterproofing; 2024-05: Expansion joint work",138,165000,RCC,Minor Cracks,8.1,87,5.7,70
+BR011,Kortalaiyar River Bridge_Ponneri-Gummidipoondi,13.3328,80.1567,2006,RCC,2024-10-18,74.2,1800000,4932,1380,"2023-03: Pier repairs; 2024-06: Deck waterproofing",167,145000,RCC,Minor Settlement,7.3,82,6.4,50
+BR012,Ponniyar River Bridge_Cuddalore,11.7289,79.7689,1996,RCC,2024-09-05,66.8,2400000,6575,1150,"2022-01: Major repairs; 2023-10: Bearing replacement",442,295000,RCC,Cracks,6.5,76,7.6,28
+BR013,Amaravathi River Bridge_Karur-Dindigul,10.9601,78.0766,2010,RCC,2024-11-12,80.3,2700000,7397,820,"2023-08: Routine maintenance; 2024-07: Joint sealing",126,135000,RCC,None,8.3,89,5.4,85
+BR014,Chittar River Bridge_Tenkasi,8.9597,77.3152,2004,RCC,2024-08-15,70.1,1900000,5205,690,"2022-05: Deck repairs; 2024-01: Drainage work",337,165000,RCC,Minor Cracks,6.8,77,7.1,42
+BR015,Manimuthar River Bridge_Tirunelveli,8.8137,77.5448,1999,Arch,2024-10-08,63.5,2200000,6027,710,"2021-08: Pier strengthening; 2023-11: Deck resurfacing",418,385000,Stone,Settlement,6.2,71,8.0,22
+BR016,Thamirabarani Tributary Bridge_Ambasamudram,8.7108,77.4512,2011,RCC,2024-11-25,82.8,1600000,4384,735,"2024-02: Inspection; 2024-08: Minor repairs",118,95000,RCC,None,8.4,90,5.0,100
+BR017,Kodaganar River Bridge_Dindigul,10.3624,77.9803,2007,RCC,2024-09-20,75.6,2500000,6849,765,"2023-05: Waterproofing; 2024-04: Bearing replacement",163,185000,RCC,Minor Corrosion,7.5,83,6.2,58
+BR018,Gundar River Bridge_Virudhunagar,9.5810,77.9624,2013,RCC,2024-12-03,85.2,2100000,5753,800,"2024-06: Routine maintenance; 2024-10: Joint work",88,105000,RCC,None,8.7,93,4.6,105
+BR019,Arjuna River Bridge_Kanchipuram,12.8342,79.7036,2002,RCC,2024-10-28,71.9,3100000,8493,1320,"2022-09: Deck repairs; 2024-02: Expansion joint replacement",275,225000,RCC,Cracks,7.0,80,6.9,48
+BR020,Vegavathi River Bridge_Vellore,12.9165,79.1325,2009,RCC,2024-11-08,78.9,2800000,7671,920,"2023-09: Painting; 2024-06: Bearing lubrication",155,125000,RCC,Minor Cracks,7.9,86,5.8,72
+FO011,Trichy Junction Flyover_Trichy,10.8155,78.6869,2014,RCC,2024-11-15,83.1,4500000,12329,950,"2024-03: Inspection; 2024-08: Minor repairs",99,115000,RCC,None,8.5,92,4.8,98
+FO012,Gandhipuram Flyover_Coimbatore,11.0168,76.9672,2010,RCC,2024-10-10,76.4,5800000,15890,650,"2023-04: Deck resurfacing; 2024-05: Joint sealing",178,195000,RCC,Minor Cracks,7.7,85,6.0,62
+FO013,Ukkadam Flyover_Coimbatore,10.9925,76.9548,2016,RCC,2024-12-08,87.6,5200000,14247,650,"2024-07: Routine maintenance; 2024-11: Bearing check",61,65000,RCC,None,9.2,97,3.5,165
+FO014,Saibaba Colony Flyover_Coimbatore,11.0234,76.9601,2012,RCC,2024-09-25,79.1,4900000,13425,650,"2023-06: Waterproofing; 2024-06: Drainage cleaning",177,145000,RCC,None,8.0,88,5.5,80
+FO015,Madurai Bypass Flyover_Madurai,9.9195,78.1426,2015,RCC,2024-11-20,84.5,3800000,10411,880,"2024-04: Inspection; 2024-09: Joint repairs",82,95000,RCC,None,8.6,93,4.7,102
+FO016,Mattuthavani Flyover_Madurai,9.9067,78.1452,2011,RCC,2024-10-15,77.8,4100000,11233,880,"2023-07: Deck repairs; 2024-04: Bearing replacement",199,175000,RCC,Minor Cracks,7.8,84,6.1,65
+FO017,Salem Junction Flyover_Salem,11.6643,78.1460,2013,RCC,2024-11-28,81.6,3600000,9863,780,"2024-02: Routine maintenance; 2024-08: Waterproofing",123,135000,RCC,None,8.3,89,5.3,88
+FO018,Hosur Flyover_Hosur,12.7409,77.8253,2016,RCC,2024-12-05,88.7,4300000,11781,890,"2024-06: Inspection; 2024-10: Minor repairs",87,75000,RCC,None,9.1,96,3.7,145
+FO019,Vellore Bypass Flyover_Vellore,12.9165,79.1567,2014,RCC,2024-10-22,82.4,3400000,9315,920,"2024-01: Deck resurfacing; 2024-07: Joint sealing",171,155000,RCC,None,8.4,91,5.1,92
+FO020,Tirunelveli Junction Flyover_Tirunelveli,8.7289,77.6882,2012,RCC,2024-09-18,78.5,2900000,7945,720,"2023-08: Waterproofing; 2024-05: Bearing work",136,145000,RCC,Minor Cracks,7.9,86,5.9,68
+BR021,Kollidam River Bridge_Srirangam,10.8667,78.6833,1987,Arch,2024-08-20,56.3,3500000,9589,950,"2020-10: Major rehabilitation; 2023-06: Pier repairs",532,520000,Stone,Settlement,5.5,65,8.5,12
+BR022,Uppar River Bridge_Ramanathapuram,9.3647,78.8378,2005,RCC,2024-10-30,73.5,1700000,4658,680,"2023-02: Deck repairs; 2024-06: Waterproofing",153,155000,RCC,Minor Cracks,7.2,81,6.6,52
+BR023,Agniar River Bridge_Sivaganga,9.8430,78.4809,2008,RCC,2024-11-18,79.4,1900000,5205,750,"2024-01: Routine maintenance; 2024-08: Joint sealing",103,115000,RCC,None,8.0,87,5.6,78
+BR024,Paravanar River Bridge_Nagapattinam,10.7657,79.8420,2003,RCC,2024-09-12,68.7,2000000,5479,1100,"2022-06: Major repairs; 2024-03: Bearing replacement",285,265000,RCC,Cracks,6.6,75,7.3,38
+BR025,Vellar Tributary Bridge_Ariyalur,11.1401,79.0782,2010,RCC,2024-11-05,80.7,1800000,4932,890,"2023-10: Waterproofing; 2024-07: Minor repairs",121,125000,RCC,None,8.2,88,5.4,82
+BR026,Swetha Nadi Bridge_Kanyakumari,8.0883,77.5385,2006,RCC,2024-10-18,74.8,1500000,4110,1680,"2023-04: Deck repairs; 2024-05: Drainage improvement",198,165000,RCC,Minor Corrosion,7.4,82,6.7,55
+BR027,Paraliyar River Bridge_Thoothukudi,8.8048,78.1349,2011,RCC,2024-12-01,83.9,2300000,6301,695,"2024-04: Inspection; 2024-09: Bearing lubrication",92,95000,RCC,None,8.5,91,4.9,96
+BR028,Nambiyar River Bridge_Namakkal,11.2189,78.1677,2004,RCC,2024-09-08,69.3,2600000,7123,805,"2022-03: Deck resurfacing; 2023-12: Joint replacement",388,285000,RCC,Cracks,6.7,77,7.4,32
+BR029,Thirumanimuthar River Bridge_Coimbatore,10.8512,76.7598,2012,RCC,2024-11-22,84.1,2400000,6575,680,"2024-03: Routine maintenance; 2024-08: Waterproofing",101,105000,RCC,None,8.6,92,4.8,100
+BR030,Moyar River Bridge_Nilgiris,11.4012,76.7234,2009,Steel,2024-10-05,75.2,1200000,3288,2100,"2023-05: Painting; 2024-04: Bearing replacement",184,195000,Steel,Minor Corrosion,7.6,84,6.8,60
+FO021,Chrompet Flyover_Chennai,12.9516,80.1462,2014,RCC,2024-11-12,82.9,6200000,16986,1200,"2024-02: Inspection; 2024-08: Joint repairs",95,125000,RCC,None,8.4,90,5.0,94
+FO022,Pallavaram Flyover_Chennai,12.9675,80.1491,2013,RCC,2024-10-08,78.6,5700000,15616,1200,"2023-09: Deck repairs; 2024-05: Waterproofing",148,165000,RCC,Minor Cracks,7.9,86,5.8,72
+FO023,Perungalathur Flyover_GST Road,12.9042,80.0892,2015,RCC,2024-12-03,86.8,5100000,13973,1220,"2024-06: Routine maintenance; 2024-10: Bearing check",84,85000,RCC,None,8.9,95,4.2,115
+FO024,Vandalur Flyover_Chennai,12.8925,80.0808,2016,RCC,2024-11-25,87.2,4800000,13151,1220,"2024-07: Inspection; 2024-10: Minor repairs",86,75000,RCC,None,9.0,96,4.0,125
+FO025,Urapakkam Flyover_GST Road,12.8654,80.0723,2014,RCC,2024-10-20,81.3,4500000,12329,1230,"2024-01: Deck resurfacing; 2024-07: Joint sealing",165,145000,RCC,None,8.3,89,5.2,90
+FO026,Guduvanchery Flyover_GST Road,12.8456,80.0598,2013,RCC,2024-09-15,77.2,4200000,11507,1240,"2023-06: Waterproofing; 2024-04: Bearing work",168,155000,RCC,Minor Cracks,7.8,85,6.0,65
+FO027,Maraimalai Nagar Flyover_GST Road,12.7989,80.0234,2015,RCC,2024-11-18,84.7,3900000,10685,1250,"2024-05: Routine maintenance; 2024-09: Joint repairs",91,105000,RCC,None,8.7,93,4.6,105
+FO028,Chengalpattu Flyover_Chengalpattu,12.6917,79.9753,2012,RCC,2024-10-12,79.5,3600000,9863,1280,"2023-08: Deck repairs; 2024-04: Waterproofing",192,175000,RCC,Minor Cracks,8.0,87,5.7,75
+FO029,Tindivanam Flyover_Tindivanam,12.2344,79.6542,2014,RCC,2024-11-08,82.1,2800000,7671,1150,"2024-03: Inspection; 2024-08: Bearing lubrication",97,95000,RCC,None,8.4,90,5.1,95
+FO030,Villupuram Flyover_Villupuram,11.9401,79.4861,2013,RCC,2024-09-28,78.9,3100000,8493,1080,"2023-07: Waterproofing; 2024-05: Joint sealing",156,135000,RCC,Minor Cracks,7.9,86,5.8,70
+BR031,Kosasthalaiyar River Bridge_Puzhal,13.1567,80.1823,2007,RCC,2024-10-25,76.1,3300000,9041,1360,"2023-06: Deck repairs; 2024-04: Bearing replacement",214,205000,RCC,Minor Cracks,7.6,83,6.5,58
+BR032,Araniar River Bridge_Kanchipuram,12.8189,79.7234,2005,RCC,2024-09-18,72.3,2700000,7397,1310,"2022-11: Major repairs; 2024-02: Joint replacement",321,245000,RCC,Cracks,7.1,79,7.0,45
+BR033,Palar Tributary Bridge_Vellore,12.9567,79.2134,2010,RCC,2024-11-15,81.4,2500000,6849,910,"2024-01: Routine maintenance; 2024-07: Waterproofing",131,145000,RCC,None,8.3,89,5.3,87
+BR034,Cheyyar River Bridge_Tiruvannamalai,12.2256,79.0747,2006,RCC,2024-10-08,73.9,2200000,6027,1020,"2023-03: Deck resurfacing; 2024-05: Drainage work",187,175000,RCC,Minor Cracks,7.3,81,6.6,54
+BR035,Ponnaiyar Tributary Bridge_Villupuram,11.9234,79.5123,2011,RCC,2024-11-28,83.6,2400000,6575,1070,"2024-04: Inspection; 2024-09: Bearing work",91,105000,RCC,None,8.5,91,4.9,98
+BR036,Vellar Main Bridge_Perambalur,11.2345,78.8812,2003,RCC,2024-09-05,67.8,2600000,7123,870,"2022-04: Major rehabilitation; 2023-11: Pier repairs",420,325000,RCC,Cracks,6.4,74,7.7,26
+BR037,Cauvery Tributary Bridge_Karur,10.9578,78.0934,2009,RCC,2024-10-18,77.6,2800000,7671,830,"2023-07: Waterproofing; 2024-06: Joint sealing",135,155000,RCC,Minor Cracks,7.8,85,6.1,64
+BR038,Amaravathi Tributary Bridge_Tiruppur,11.1085,77.3411,2012,RCC,2024-11-22,84.8,2300000,6301,710,"2024-05: Routine maintenance; 2024-09: Minor repairs",94,95000,RCC,None,8.6,92,4.7,103
+BR039,Bhavani Tributary Bridge_Erode,11.3289,77.7456,2008,RCC,2024-10-12,75.4,2500000,6849,770,"2023-04: Deck repairs; 2024-03: Bearing replacement",223,185000,RCC,Minor Corrosion,7.5,83,6.3,57
+BR040,Noyyal Tributary Bridge_Tiruppur,11.0756,77.3567,2013,RCC,2024-12-01,85.9,2100000,5753,690,"2024-06: Inspection; 2024-10: Waterproofing",92,105000,RCC,None,8.8,94,4.4,108
+FO031,Ambattur Flyover_Chennai,13.1143,80.1548,2013,RCC,2024-11-05,80.8,6800000,18630,1200,"2024-01: Deck resurfacing; 2024-07: Joint repairs",127,165000,RCC,None,8.2,88,5.4,83
+FO032,Avadi Flyover_Chennai,13.1143,80.1009,2014,RCC,2024-10-15,79.3,5600000,15342,1200,"2023-09: Waterproofing; 2024-05: Bearing work",153,145000,RCC,Minor Cracks,7.9,86,5.8,71
+FO033,Poonamallee Flyover_Chennai,13.0475,80.0953,2012,RCC,2024-09-22,76.9,6100000,16712,1200,"2023-05: Deck repairs; 2024-04: Drainage cleaning",171,175000,RCC,Minor Cracks,7.7,84,6.2,62
+FO034,Thiruvottiyur Flyover_Chennai,13.1653,80.3011,2015,RCC,2024-11-18,83.4,4900000,13425,1220,"2024-04: Routine maintenance; 2024-09: Joint sealing",91,115000,RCC,None,8.5,91,5.0,96
+FO035,Manali Flyover_Chennai,13.1667,80.2667,2016,RCC,2024-12-08,87.9,4300000,11781,1220,"2024-07: Inspection; 2024-11: Minor repairs",61,75000,RCC,None,9.1,96,3.6,155
+FO036,Ennore Flyover_Chennai,13.2167,80.3000,2014,RCC,2024-10-28,81.7,3800000,10411,1240,"2024-02: Deck resurfacing; 2024-07: Waterproofing",154,155000,RCC,None,8.3,89,5.2,91
+FO037,Perambur Flyover_Chennai,13.1167,80.2333,2013,RCC,2024-09-15,78.1,5900000,16164,1200,"2023-08: Waterproofing; 2024-04: Bearing replacement",168,165000,RCC,Minor Cracks,7.8,85,5.9,69
+FO038,Vyasarpadi Flyover_Chennai,13.0833,80.2333,2012,RCC,2024-10-20,77.4,6300000,17260,1200,"2023-06: Deck repairs; 2024-05: Joint work",178,175000,RCC,Minor Cracks,7.7,84,6.1,64
+FO039,Washermanpet Flyover_Chennai,13.0833,80.2667,2014,RCC,2024-11-12,82.6,5700000,15616,1200,"2024-03: Routine maintenance; 2024-08: Waterproofing",101,125000,RCC,None,8.4,90,5.1,93
+FO040,Royapuram Flyover_Chennai,13.1167,80.2833,2015,RCC,2024-12-03,86.1,5200000,14247,1210,"2024-06: Inspection; 2024-10: Bearing check",88,95000,RCC,None,8.8,94,4.5,107
+BR041,Thamirabarani Main Bridge_Kallidaikurichi,8.6834,77.4723,1994,Arch,2024-08-28,61.5,2100000,5753,725,"2021-06: Major rehabilitation; 2023-09: Pier strengthening",456,425000,Stone,Settlement,6.0,69,8.2,18
+BR042,Vaippar River Bridge_Srivaikuntam,8.6289,77.9156,2007,RCC,2024-10-15,74.6,1800000,4932,680,"2023-05: Deck repairs; 2024-04: Waterproofing",194,165000,RCC,Minor Cracks,7.4,82,6.7,56
+BR043,Manimuthar Tributary Bridge_Tenkasi,8.9234,77.3567,2010,RCC,2024-11-08,79.8,1600000,4384,695,"2024-01: Routine maintenance; 2024-07: Joint sealing",124,125000,RCC,None,8.0,87,5.6,79
+BR044,Chittar Tributary Bridge_Courtallam,8.9345,77.2856,2005,RCC,2024-09-18,71.2,1700000,4658,710,"2022-08: Major repairs; 2024-02: Bearing replacement",320,235000,RCC,Cracks,6.9,78,7.1,44
+BR045,Ramanathi River Bridge_Rajapalayam,9.4512,77.5534,2011,RCC,2024-11-25,83.2,1900000,5205,765,"2024-04: Inspection; 2024-09: Waterproofing",87,105000,RCC,None,8.5,91,4.9,99
+BR046,Arjuna Tributary Bridge_Walajabad,12.7845,79.8123,2006,RCC,2024-10-08,73.1,2300000,6301,1300,"2023-02: Deck resurfacing; 2024-05: Drainage improvement",186,175000,RCC,Minor Cracks,7.2,80,6.8,53
+BR047,Cooum Tributary Bridge_Porur,13.0378,80.1567,2008,RCC,2024-09-22,75.8,2600000,7123,1200,"2023-06: Waterproofing; 2024-04: Joint repairs",171,155000,RCC,Minor Corrosion,7.6,84,6.4,59
+BR048,Adyar Tributary Bridge_Velachery,12.9756,80.2234,2012,RCC,2024-11-15,82.5,2800000,7671,1350,"2024-02: Routine maintenance; 2024-08: Bearing work",98,125000,RCC,None,8.4,90,5.2,92
+BR049,Buckingham Canal Bridge_Neelankarai,12.9489,80.2589,2009,RCC,2024-10-25,77.1,2400000,6575,1280,"2023-08: Deck repairs; 2024-05: Waterproofing",153,165000,RCC,Minor Cracks,7.7,85,6.0,66
+BR050,Otteri Nullah Bridge_Purasawalkam,13.0856,80.2545,2004,RCC,2024-09-05,68.4,2700000,7397,1200,"2022-05: Major rehabilitation; 2023-12: Joint replacement",399,295000,RCC,Cracks,6.5,75,7.5,29

@@ -1,0 +1,108 @@
+{
+  "training_date": "2026-02-02T14:46:12.052229",
+  "samples": 1500,
+  "features": 44,
+  "feature_names": [
+    "Location_Latitude",
+    "Location_Longitude",
+    "Length_Meters",
+    "Width_Meters",
+    "Current_Condition_Index",
+    "Surface_Condition_Rating",
+    "Structural_Rating",
+    "Annual_Traffic_Volume",
+    "Average_Daily_Traffic",
+    "Heavy_Vehicle_Percentage",
+    "Rainfall_Annual_mm",
+    "Coastal_Proximity_km",
+    "Total_Maintenance_Count",
+    "Cost_Last_Maintenance",
+    "Load_Capacity_Remaining",
+    "Age_Log",
+    "Days_Maintenance_Log",
+    "Remaining_Life_Ratio",
+    "Life_Used_Percentage",
+    "Condition_Risk",
+    "Surface_Risk",
+    "Structural_Risk",
+    "Capacity_Risk",
+    "Traffic_Intensity",
+    "Daily_Traffic_Log",
+    "Heavy_Vehicle_Risk",
+    "Traffic_Stress",
+    "Rainfall_Stress",
+    "Coastal_Risk",
+    "Environmental_Stress_Score",
+    "Total_Issues_Count",
+    "Issues_Severity",
+    "Type_Risk_Factor",
+    "Material_Durability",
+    "Span_Complexity",
+    "Maintenance_Frequency",
+    "Maintenance_Cost_Log",
+    "Avg_Annual_Maintenance_Cost",
+    "Age_Condition_Interaction",
+    "Traffic_Condition_Interaction",
+    "Age_Traffic_Interaction",
+    "Env_Age_Interaction",
+    "Degradation_Rate",
+    "Composite_Risk_Score"
+  ],
+  "metrics": {
+    "LightGBM": {
+      "r2_score": 0.12945129402975764,
+      "rmse": 11.118178464937507,
+      "mae": 9.103975394196926,
+      "mape": 42.12008129739891
+    },
+    "XGBoost": {
+      "r2_score": 0.1131223458960765,
+      "rmse": 11.221966295491889,
+      "mae": 9.069946619669595,
+      "mape": 42.127687181983056
+    },
+    "RandomForest": {
+      "r2_score": 0.12547703529359355,
+      "rmse": 11.143528110469699,
+      "mae": 9.169768117968374,
+      "mape": 43.242415098421944
+    }
+  },
+  "best_params": {
+    "lightgbm": {
+      "num_leaves": 50,
+      "max_depth": 8,
+      "learning_rate": 0.05,
+      "min_child_samples": 20,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 1.0,
+      "reg_lambda": 1.0
+    },
+    "xgboost": {
+      "max_depth": 6,
+      "learning_rate": 0.05,
+      "n_estimators": 200,
+      "min_child_weight": 3,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "gamma": 0.1,
+      "reg_alpha": 1.0,
+      "reg_lambda": 1.0
+    },
+    "random_forest": {
+      "n_estimators": 200,
+      "max_depth": 15
+    }
+  },
+  "cv_scores": {
+    "LightGBM": {
+      "r2_mean": 0.03981390145030868,
+      "r2_std": 0.06976273465810541,
+      "rmse_mean": 11.91578147999355,
+      "rmse_std": 0.5859958240648099,
+      "mae_mean": 9.3758056807745,
+      "mae_std": 0.5872774728449655
+    }
+  }
+}

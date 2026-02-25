@@ -1,0 +1,80 @@
+# Infrastructure Prediction Model Configuration
+# Tamil Nadu Roads, Bridges & Highways Maintenance Prediction
+
+project:
+  name: "Tamil Nadu Infrastructure Prediction"
+  version: "1.0.0"
+  region: "Tamil Nadu, India"
+  author: "AI Infrastructure Development Team"
+
+data:
+  raw_data_path: "data/raw/"
+  processed_data_path: "data/processed/"
+  features_path: "data/features/"
+  dataset_file: "data/datasets.csv"
+  min_samples: 500
+  recommended_samples: 1500
+  
+  required_columns:
+    - "Bridge_ID"
+    - "Construction_Year"
+    - "Current_Condition_Index"
+    - "Last_Inspection_Date"
+    - "Annual_Traffic_Volume"
+    - "Bridge_Type"
+    - "Location_Latitude"
+    - "Location_Longitude"
+    - "Material_Type"
+    - "Rainfall_Annual_mm"
+
+model:
+  random_state: 42
+  test_size: 0.15
+  val_size: 0.15
+  target_column: "Days_Until_Maintenance"
+  
+  lightgbm:
+    n_estimators: 1000
+    early_stopping_rounds: 50
+    optuna_trials: 100
+    param_space:
+      num_leaves: [20, 150]
+      max_depth: [3, 12]
+      learning_rate: [0.01, 0.1]
+      min_child_samples: [5, 50]
+      subsample: [0.6, 1.0]
+      colsample_bytree: [0.6, 1.0]
+      reg_alpha: [0.0, 10.0]
+      reg_lambda: [0.0, 10.0]
+
+  xgboost:
+    n_estimators: 1000
+    early_stopping_rounds: 50
+    
+  random_forest:
+    n_estimators: 200
+    max_depth: 15
+
+performance_targets:
+  r2_score: 0.82
+  rmse_days: 25
+  mae_days: 18
+  accuracy_classification: 0.88
+  precision_critical: 0.90
+  recall_critical: 0.85
+
+urgency_thresholds:
+  critical: 30        # days
+  high_priority: 90   # days
+  medium_priority: 180  # days
+  
+api:
+  host: "0.0.0.0"
+  port: 8000
+  response_time_target_ms: 500
+  throughput_target_req_min: 100
+
+paths:
+  models_dir: "models/"
+  results_dir: "results/"
+  shap_plots_dir: "results/shap_plots/"
